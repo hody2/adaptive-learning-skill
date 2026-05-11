@@ -1,0 +1,18 @@
+{
+  "name": "adaptive-learning-skill",
+  "description": "自适应知识学习 skill：根据学习者背景自动调整教学方式，用类比驱动、地图优先、迭代验证的方法教授任何领域的论文、教材、博客等知识材料",
+  "version": "1.0.0",
+  "author": {
+    "name": "icybee666"
+  },
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "teaching",
+    "adaptive",
+    "paper-reading",
+    "knowledge",
+    "analogy-driven",
+    "skill"
+  ]
+}
